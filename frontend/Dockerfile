@@ -26,7 +26,7 @@ RUN npm run build
 # ---------------------------------------------------------------------------
 # Stage 2 — nginx runtime (no Node.js, no toolchain, no dev dependencies)
 # ---------------------------------------------------------------------------
-FROM public.ecr.aws/docker/library/nginx:1.30-alpine@sha256:83cc137be6094da4a311e2882a048eb15d463ff06250f4c05dd611d27468bdce AS runtime
+FROM public.ecr.aws/docker/library/nginx:1.31-alpine@sha256:25a0ee122bb000ec1286aa01f6dd34c8e01fb1a2c730e723398c513093cdc2c8 AS runtime
 
 # Offline-upgrade busybox / busybox-binsh / ssl_client to the fixed Alpine 3.24
 # build (1.37.0-r35). Pinned APKs + SHA-256 checksums are in the build context;
